@@ -1,6 +1,6 @@
 # 1 · Calculator
 
-An iPhone and iPad calculator: + − × ÷, decimals, ±, %, C/AC, chained operations
+An iPhone-style calculator: + − × ÷, decimals, ±, %, C/AC, chained operations
 (2 + 3 × 4 =), repeated equals (2 + 3 = = =), "Error" on division by zero,
 and **swipe on the number to delete the last digit**.
 
@@ -9,7 +9,7 @@ and **swipe on the number to delete the last digit**.
 | Order | File | What you learn |
 |---|---|---|
 | 1 | `CalculatorEngine.swift` | The logic, with no UI at all. `enum`, `struct`, `mutating`, `private(set)`, optionals (`Decimal?`), `guard`, `switch`, why `Decimal` instead of `Double`, `NumberFormatter` |
-| 2 | `CalculatorTests/CalculatorEngineTests.swift` | Unit tests with XCTest. Run them with **⌘U**. Write tests *while* you rebuild the engine. |
+| 2 | `TestsToAdd/CalculatorEngineTests.swift` (see the main README to add it) | Unit tests with XCTest. Run them with **⌘U**. Write tests *while* you rebuild the engine. |
 | 3 | `CalculatorButton.swift` | Enums with associated values (`.digit(7)`), computed properties, describing the UI as data (`rows`) |
 | 4 | `CalculatorViewModel.swift` | MVVM, `@Observable`, the "one function receives every tap" pattern |
 | 5 | `ContentView.swift` | SwiftUI layout: `VStack`, `HStack`, `ForEach`, `GeometryReader`, gestures, custom `ButtonStyle`, small reusable views |
