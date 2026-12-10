@@ -1,6 +1,6 @@
 # 1 · Calculator
 
-An iPhone-style calculator: + − × ÷, decimals, ±, %, C/AC, chained operations
+An iPhone and iPad calculator: + − × ÷, decimals, ±, %, C/AC, chained operations
 (2 + 3 × 4 =), repeated equals (2 + 3 = = =), "Error" on division by zero,
 and **swipe on the number to delete the last digit**.
 
